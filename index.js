@@ -9209,6 +9209,7 @@ var stringToUTF8Array = (str, heap, outIdx, maxBytesToWrite) => {
 
 
 
+
   
   
   
@@ -9743,51 +9744,53 @@ function checkIncomingModuleAPI() {
   ignoredModuleProp('wasmBinary');
 }
 var ASM_CONSTS = {
-  478442: () => { if (document.fullscreenElement) return 1; },  
- 478488: () => { return Module.canvas.width; },  
- 478520: () => { return parseInt(Module.canvas.style.width); },  
- 478568: () => { document.exitFullscreen(); },  
- 478595: () => { setTimeout(function(){ Module.requestFullscreen(false, false); }, 100); },  
- 478667: () => { if (document.fullscreenElement) return 1; },  
- 478713: () => { return Module.canvas.width; },  
- 478745: () => { return screen.width; },  
- 478770: () => { document.exitFullscreen(); },  
- 478797: ($0) => { const canvasId = UTF8ToString($0); setTimeout(function() { Module.requestFullscreen(false, true); setTimeout(function() { document.querySelector(canvasId).style.width="unset"; }, 100); }, 100); },  
- 478991: () => { return window.innerWidth; },  
- 479017: () => { return window.innerHeight; },  
- 479044: () => { if (document.fullscreenElement) return 1; },  
- 479090: () => { return Module.canvas.width; },  
- 479122: () => { return parseInt(Module.canvas.style.width); },  
- 479170: () => { if (document.fullscreenElement) return 1; },  
- 479216: () => { return Module.canvas.width; },  
- 479248: () => { return screen.width; },  
- 479273: () => { return window.innerWidth; },  
- 479299: () => { return window.innerHeight; },  
- 479326: () => { if (document.fullscreenElement) return 1; },  
- 479372: () => { return Module.canvas.width; },  
- 479404: () => { return screen.width; },  
- 479429: () => { document.exitFullscreen(); },  
- 479456: () => { if (document.fullscreenElement) return 1; },  
- 479502: () => { return Module.canvas.width; },  
- 479534: () => { return parseInt(Module.canvas.style.width); },  
- 479582: () => { document.exitFullscreen(); },  
- 479609: ($0) => { Module.canvas.style.opacity = $0; },  
- 479647: () => { return screen.width; },  
- 479672: () => { return screen.height; },  
- 479698: () => { return window.screenX; },  
- 479725: () => { return window.screenY; },  
- 479752: () => { return window.devicePixelRatio; },  
- 479788: ($0) => { navigator.clipboard.writeText(UTF8ToString($0)); },  
- 479841: ($0) => { Module.canvas.style.cursor = UTF8ToString($0); },  
- 479892: () => { Module.canvas.style.cursor = 'none'; },  
- 479929: ($0, $1, $2, $3) => { try { navigator.getGamepads()[$0].vibrationActuator.playEffect('dual-rumble', { startDelay: 0, duration: $3, weakMagnitude: $1, strongMagnitude: $2 }); } catch (e) { try { navigator.getGamepads()[$0].hapticActuators[0].pulse($2, $3); } catch (e) { } } },  
- 480185: ($0) => { Module.canvas.style.cursor = UTF8ToString($0); },  
- 480236: () => { if (document.pointerLockElement) return 1; },  
- 480283: () => { if (document.fullscreenElement) return 1; },  
- 480329: () => { return window.innerWidth; },  
- 480355: () => { return window.innerHeight; }
+  479503: () => { if (document.fullscreenElement) return 1; },  
+ 479549: () => { return Module.canvas.width; },  
+ 479581: () => { return parseInt(Module.canvas.style.width); },  
+ 479629: () => { document.exitFullscreen(); },  
+ 479656: () => { setTimeout(function(){ Module.requestFullscreen(false, false); }, 100); },  
+ 479728: () => { if (document.fullscreenElement) return 1; },  
+ 479774: () => { return Module.canvas.width; },  
+ 479806: () => { return screen.width; },  
+ 479831: () => { document.exitFullscreen(); },  
+ 479858: ($0) => { const canvasId = UTF8ToString($0); setTimeout(function() { Module.requestFullscreen(false, true); setTimeout(function() { document.querySelector(canvasId).style.width="unset"; }, 100); }, 100); },  
+ 480052: () => { return window.innerWidth; },  
+ 480078: () => { return window.innerHeight; },  
+ 480105: () => { if (document.fullscreenElement) return 1; },  
+ 480151: () => { return Module.canvas.width; },  
+ 480183: () => { return parseInt(Module.canvas.style.width); },  
+ 480231: () => { if (document.fullscreenElement) return 1; },  
+ 480277: () => { return Module.canvas.width; },  
+ 480309: () => { return screen.width; },  
+ 480334: () => { return window.innerWidth; },  
+ 480360: () => { return window.innerHeight; },  
+ 480387: () => { if (document.fullscreenElement) return 1; },  
+ 480433: () => { return Module.canvas.width; },  
+ 480465: () => { return screen.width; },  
+ 480490: () => { document.exitFullscreen(); },  
+ 480517: () => { if (document.fullscreenElement) return 1; },  
+ 480563: () => { return Module.canvas.width; },  
+ 480595: () => { return parseInt(Module.canvas.style.width); },  
+ 480643: () => { document.exitFullscreen(); },  
+ 480670: ($0) => { Module.canvas.style.opacity = $0; },  
+ 480708: () => { return screen.width; },  
+ 480733: () => { return screen.height; },  
+ 480759: () => { return window.screenX; },  
+ 480786: () => { return window.screenY; },  
+ 480813: () => { return window.devicePixelRatio; },  
+ 480849: ($0) => { navigator.clipboard.writeText(UTF8ToString($0)); },  
+ 480902: ($0) => { Module.canvas.style.cursor = UTF8ToString($0); },  
+ 480953: () => { Module.canvas.style.cursor = 'none'; },  
+ 480990: ($0, $1, $2, $3) => { try { navigator.getGamepads()[$0].vibrationActuator.playEffect('dual-rumble', { startDelay: 0, duration: $3, weakMagnitude: $1, strongMagnitude: $2 }); } catch (e) { try { navigator.getGamepads()[$0].hapticActuators[0].pulse($2, $3); } catch (e) { } } },  
+ 481246: ($0) => { Module.canvas.style.cursor = UTF8ToString($0); },  
+ 481297: () => { if (document.pointerLockElement) return 1; },  
+ 481344: () => { if (document.fullscreenElement) return 1; },  
+ 481390: () => { return window.innerWidth; },  
+ 481416: () => { return window.innerHeight; }
 };
-function DownloadBytes(name,mime,data,len) { var bytes = HEAPU8.slice(data, data + len); var url = URL.createObjectURL(new Blob([bytes], { type: UTF8ToString(mime) })); var a = document.createElement('a'); a.href = url; a.download = UTF8ToString(name); document.body.appendChild(a); a.click(); a.remove(); setTimeout(function () { URL.revokeObjectURL(url); }, 5000); }
+function DownloadBytes(name,mime,data,len) { try { var bytes = HEAPU8.slice(data, data + len); var url = URL.createObjectURL(new Blob([bytes], { type: UTF8ToString(mime) })); var a = document.createElement('a'); a.href = url; a.download = UTF8ToString(name); document.body.appendChild(a); a.click(); a.remove(); setTimeout(function () { URL.revokeObjectURL(url); }, 60000); return 1; } catch (e) { return 0; } }
+function CopyPngToClipboard(data,len) { try { if (!navigator.clipboard || typeof navigator.clipboard.write !== 'function' || typeof ClipboardItem === 'undefined') { window.__raywebClipState = 3; return 0; } var bytes = HEAPU8.slice(data, data + len); var blob = new Blob([bytes], { type: 'image/png' }); window.__raywebClipState = 1; navigator.clipboard.write([new ClipboardItem({ 'image/png': blob })]).then(function () { window.__raywebClipState = 2; }, function () { window.__raywebClipState = 3; }); return 1; } catch (e) { window.__raywebClipState = 3; return 0; } }
+function PollClipboardState() { var s = window.__raywebClipState || 0; if (s === 2 || s === 3) window.__raywebClipState = 0; return s; }
 function NotifyWebFrame(ready,w,h) { window.__raywebReady = ready; window.__raywebW = w; window.__raywebH = h; window.__raywebFrame = (window.__raywebFrame || 0) + 1; }
 function SetCanvasIdJs(out,outSize) { var canvasId = "#" + Module.canvas.id; stringToUTF8(canvasId, out, outSize); }
 function __asyncjs__RequestClipboardData() { return Asyncify.handleAsync(async () => { if (navigator.clipboard && window.isSecureContext) { let items = await navigator.clipboard.read(); for (const item of items) { if (item.types.includes("text/plain")) { const blob = await item.getType("text/plain"); const text = await blob.text(); window._lastClipboardString = text; } else if (item.types.find(t => t.startsWith("image/"))) { const blob = await item.getType(item.types.find(t => t.startsWith("image/"))); const bitmap = await createImageBitmap(blob); const canvas = document.createElement('canvas'); canvas.width = bitmap.width; canvas.height = bitmap.height; const ctx = canvas.getContext('2d'); ctx.drawImage(bitmap, 0, 0); const imgData = ctx.getImageData(0, 0, canvas.width, canvas.height).data; window._lastImgWidth = canvas.width; window._lastImgHeight = canvas.height; window._lastImgData = imgData; } } } else console.warn("Clipboard read() requires HTTPS/Localhost"); }); }
@@ -9845,9 +9848,13 @@ function assignWasmExports(wasmExports) {
 
 var wasmImports = {
   /** @export */
+  CopyPngToClipboard,
+  /** @export */
   DownloadBytes,
   /** @export */
   NotifyWebFrame,
+  /** @export */
+  PollClipboardState,
   /** @export */
   SetCanvasIdJs,
   /** @export */
